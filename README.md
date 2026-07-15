@@ -65,9 +65,9 @@ Gen_Media/
 Inside the `backend` folder, duplicate the `.env.example` file, rename it to `.env`, and provide your API keys:
 
 ```env
-GEMINI_API_KEY=your_actual_gemini_key_here
-COMFYUI_URL=https://your-cloudflare-tunnel.trycloudflare.com
-KOKORO_API_URL=http://127.0.0.1:8880
+LLM_API_KEY=***
+COMFYUI_URL=***
+KOKORO_API_URL=***
 ```
 > **💡 Tip:** If you aren't using ComfyUI or Kokoro TTS locally, you can disable them in the UI! The backend will gracefully skip those generation steps and only return the narrative text.
 
